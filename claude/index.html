@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sato</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#games">SATO</a>
+  <nav id="nav">
+    <a href="#games">Games</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#timao">Timão</a>
+    <a href="#trabalho">Trabalho</a>
+    <a href="#download">Download</a>
+    <a href="#links">Links</a>
+    <a href="#adm">ADM</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ GAMES ============ -->
+<section id="games">
+  <h2>Games</h2>
+  <div class="carousel" data-section="games"></div>
+  <div class="blocks">
+    <article class="block"><h3>Arcade</h3><p>Clássicos de fliperama.</p></article>
+    <article class="block"><h3>Nintendo</h3><p>NES, Game Boy, N64 e mais.</p></article>
+    <article class="block"><h3>Super Nes</h3><p>A era 16 bits da Nintendo.</p></article>
+    <article class="block"><h3>Mega Drive</h3><p>Os grandes jogos da Sega.</p></article>
+    <article class="block"><h3>Emuladores</h3><p>Emuladores para cada plataforma.</p></article>
+    <article class="block"><h3>Roms</h3><p>Em breve.</p></article>
+  </div>
+</section>
+
+<!-- ============ GALERIA ============ -->
+<section id="galeria">
+  <h2>Galeria</h2>
+  <div class="carousel" data-section="galeria"></div>
+  <div class="blocks">
+    <article class="block"><h3>Em breve</h3><p>Suas fotos e imagens aparecerão aqui.</p></article>
+  </div>
+</section>
+
+<!-- ============ TIMÃO ============ -->
+<section id="timao">
+  <h2>Timão</h2>
+  <div class="carousel" data-section="timao"></div>
+  <div class="blocks">
+    <article class="block">
+      <h3>História</h3>
+      <p>Sport Club Corinthians Paulista, fundado em 1º de setembro de 1910, no Bom Retiro, em São Paulo, por cinco operários.</p>
+    </article>
+    <article class="block">
+      <h3>Títulos</h3>
+      <ul>
+        <li>Libertadores: 2012</li>
+        <li>Mundial de Clubes: 2000 e 2012</li>
+        <li>Recopa Sul-Americana: 2013</li>
+        <li>Campeonato Brasileiro: 1990, 1998, 1999, 2005, 2011, 2015 e 2017</li>
+      </ul>
+    </article>
+    <article class="block"><h3>Fotos</h3><p>Em breve.</p></article>
+    <article class="block"><h3>Wallpaper</h3><p>Em breve.</p></article>
+  </div>
+</section>
+
+<!-- ============ TRABALHO ============ -->
+<section id="trabalho">
+  <h2>Trabalho</h2>
+  <div class="carousel" data-section="trabalho"></div>
+  <div class="blocks" id="grid-trabalho"></div>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section id="download">
+  <h2>Download</h2>
+  <div class="carousel" data-section="download"></div>
+  <div class="blocks">
+    <article class="block"><h3>Games</h3><p>Em breve.</p></article>
+    <article class="block"><h3>Trabalho</h3><p>Em breve.</p></article>
+    <article class="block"><h3>Fotos</h3><p>Em breve.</p></article>
+    <article class="block"><h3>Wallpaper</h3><p>Em breve.</p></article>
+  </div>
+</section>
+
+<!-- ============ LINKS ============ -->
+<section id="links">
+  <h2>Links</h2>
+  <div class="carousel" data-section="links"></div>
+  <div class="blocks" id="grid-links"></div>
+</section>
+
+<!-- ============ ADM ============ -->
+<section id="adm">
+  <h2>ADM</h2>
+  <div class="carousel" data-section="adm"></div>
+
+  <div id="adm-lock" class="block narrow">
+    <h3>Área restrita</h3>
+    <form id="adm-form" autocomplete="off">
+      <input type="password" id="adm-pass" placeholder="Senha" inputmode="numeric" required>
+      <button type="submit">Entrar</button>
+    </form>
+    <p id="adm-msg" class="msg"></p>
+  </div>
+
+  <div id="adm-panel" hidden>
+    <div class="block">
+      <h3>Adicionar link</h3>
+      <form id="link-form" class="stack">
+        <input id="lk-name" placeholder="Nome" required>
+        <input id="lk-url" type="url" placeholder="https://..." required>
+        <select id="lk-target">
+          <option value="links">Seção Links</option>
+          <option value="trabalho">Seção Trabalho</option>
+        </select>
+        <button type="submit">Adicionar</button>
+      </form>
+      <p class="hint">Os links adicionados ficam salvos neste navegador.</p>
+    </div>
+    <div class="block">
+      <h3>Links adicionados</h3>
+      <ul id="custom-list" class="plain"></ul>
+    </div>
+    <button id="adm-logout" class="ghost">Sair do ADM</button>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section id="contato">
+  <h2>Contato</h2>
+  <div class="carousel" data-section="contato"></div>
+  <div class="blocks">
+    <article class="block">
+      <h3>Mensagem</h3>
+      <form id="contact-form" class="stack">
+        <input id="ct-name" placeholder="Seu nome" required>
+        <textarea id="ct-msg" rows="4" placeholder="Mensagem" required></textarea>
+        <button type="submit">Enviar por e-mail</button>
+      </form>
+    </article>
+    <article class="block">
+      <h3>Online</h3>
+      <ul class="plain">
+        <li><a href="https://github.com/satoclaro" target="_blank" rel="noopener">GitHub: satoclaro</a></li>
+        <li><a href="https://sato.gamer.gd/?i=1" target="_blank" rel="noopener">sato.gamer.gd</a></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">Fernando Sato - Versão 1.0 - 06/12/2026 19:56</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
