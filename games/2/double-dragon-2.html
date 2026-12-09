@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#10131d">
+<title>Double Dragon II: The Revenge • Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1019;color:#fff;font:15px system-ui,Arial,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:#171e2c;border-bottom:1px solid #34405a}
+header a{color:#ffcf63;text-decoration:none;font-weight:800}h1{font-size:clamp(1rem,3vw,1.45rem);margin:0}
+main{max-width:1100px;margin:auto;padding:14px}.hint{color:#aeb9cb;text-align:center;margin:8px 0 14px}
+#game-wrap{width:100%;height:min(72vh,720px);min-height:340px;background:#000;border:2px solid #34405a;border-radius:12px;overflow:hidden}
+#game{width:100%;height:100%}.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0}
+button{border:0;border-radius:9px;padding:11px 16px;background:#ffca55;color:#171717;font-weight:900;font-size:14px}
+.small{font-size:.85rem;color:#9ca9bd;text-align:center;line-height:1.5}
+@media(max-width:600px){main{padding:8px}#game-wrap{height:65vh;min-height:300px}header{padding:10px}}
+</style>
+</head>
+<body>
+<header><a href="index.html">← MENU</a><h1>Double Dragon II: The Revenge</h1><span>ARCADE</span></header>
+<main>
+<p class="hint">Aguarde o carregamento. No celular, use os controles virtuais do emulador e gire a tela para a horizontal.</p>
+<div id="game-wrap"><div id="game"></div></div>
+<div class="actions"><button type="button" onclick="location.reload()">REINICIAR JOGO</button><button type="button" onclick="document.getElementById('game-wrap').requestFullscreen?.()">TELA CHEIA</button></div>
+<p class="small">O emulador carrega pela internet. Controles, fichas, Start e mapeamento de teclas podem ser ajustados no menu do próprio emulador.</p>
+</main>
+<script>
+  // EmulatorJS: núcleo MAME para ROMs de arcade.
+  // A compatibilidade depende da versão exata do conjunto ROM/MAME.
+  window.EJS_player = '#game';
+  window.EJS_core = 'mame';
+  window.EJS_gameUrl = 'roms/ddragon2.zip';
+  window.EJS_gameName = 'Double Dragon II: The Revenge';
+  window.EJS_pathtodata = 'https://cdn.emulatorjs.org/stable/data/';
+  window.EJS_startOnLoaded = false;
+  window.EJS_color = '#d99b32';
+  window.EJS_language = 'pt-BR';
+  window.EJS_gameID = 'double-dragon-arcade-2';
+  window.EJS_mameCore = '1|0';
+</script>
+<script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
+</body></html>
